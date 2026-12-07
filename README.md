@@ -11,7 +11,7 @@ A simple stamp card that works on any phone. No app, no server.
 ## Change cafe name, stamps, reward or PIN
 Open `index.html` on GitHub, click the pencil icon, and edit the line under "EDIT THESE 4 SETTINGS":
 
-    {"cafe":"Your Cafe","total":10,"reward":"a free coffee","pin":"1234"}
+    {"cafe":"viraj cafe","total":10,"reward":"a free coffee","pin":"1234"}
 
 Commit the change. Customers get the new settings the next time they open the card.
 
